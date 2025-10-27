@@ -1,0 +1,70 @@
+/* style.css for BAIS 3300 Web Form Project */
+
+body {
+  background-color: #f4f8fc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #222;
+}
+
+h1 {
+  color: #004080;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+p.lead {
+  color: #333;
+}
+
+.btn-primary {
+  background-color: #004080;
+  border-color: #004080;
+  font-weight: 600;
+}
+
+.btn-primary:hover {
+  background-color: #0066cc;
+  border-color: #0066cc;
+}
+
+.btn-success {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.btn-success:hover {
+  background-color: #157347;
+  border-color: #157347;
+}
+
+.container {
+  max-width: 700px;
+}
+
+.form-label {
+  font-weight: 600;
+}
+
+input.form-control:focus {
+  border-color: #004080;
+  box-shadow: 0 0 0 0.2rem rgba(0, 64, 128, 0.25);
+}
+
+a.btn-secondary {
+  background-color: #6c757d;
+  border: none;
+}
+
+a.btn-secondary:hover {
+  background-color: #5c636a;
+}
+
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+  .container {
+    padding: 1rem;
+  }
+}
